@@ -1,0 +1,31 @@
+{
+  "file": "proofs/oeis-a045761.lean",
+  "accepted": true,
+  "proof_sha256": "78965f41f0dc490e550d50ee8f2c6880d836240c8d5d2842c3becf33eff92ff4",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "checker_sha256": "59190c1af6dd215a2acda93bec1732693dc0507057e278567b3bcf773eded453",
+  "memory_limit_bytes": 6442450944,
+  "cpus": "0,1",
+  "swap_enabled": false,
+  "measurement": {
+    "checker_exit": 0,
+    "elapsed_seconds": 17.20657817600295,
+    "peak_cgroup_bytes": 1030459392
+  },
+  "verdict": {
+    "file": "proofs/oeis-a045761.lean",
+    "type": "proof",
+    "problem": "oeis-a045761",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_oeis_a045761",
+    "errors": [],
+    "target": "type_of% @OMA.S_oeis_a045761.main",
+    "decl": "OMA.S_oeis_a045761.main",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}
